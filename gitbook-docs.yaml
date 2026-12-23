@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS Chess Tutorial
+  structure:
+    - type: space
+      key: space-chess-tutorial
+      title: XOOPS Chess Tutorial
+      path: chess-tutorial
+      default: true
+      content:
+        directory: ./
